@@ -1,16 +1,16 @@
 remote_transmitter:
   id: tx_id
-  pin: GPIO00
+  pin: GPIO00                # an eigene Verkabelung anpassen
   carrier_duty_percent: 100
   non_blocking: true
 
 external_components:
-  - source: github://<dein-username>/<dein-repo>@main
+  - source: github://siwinter/fht8v-esphome-ha@main
     components: [ fht_valve ]
 
 number:
   - platform: fht_valve
-    name: "sz_valve"
-    c1: 77
-    c2: 6
+    name: "sz_valve"        # passenden Namen wählen
+    c1: 77                  # Teil 1 des Gerätecodes (Hauscode, Sicherheitscode)
+    c2: 6                   # Teil 2 des Gerätecodes (Hauscode, Sicherheitscode)
     transmitter_id: tx_id
