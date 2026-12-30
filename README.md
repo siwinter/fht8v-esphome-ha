@@ -29,12 +29,14 @@ Das System besteht aus zwei Komponenten:
 3. Füge die URL dieses Repositories ein: `https://github.com/<dein-username>/<dein-repo>`
 4. Wähle als Kategorie **Integration** und klicke auf **Hinzufügen**.
 5. Suche nach **FHT 8V Climate Controller** und installiere die Integration.
-6. Starte Home Assistant neu.
+6. Erweitere die configuration.yaml im Home Assistant-Verzeichnis um Abschnitte für die vorhandenen Thermostatventile (s. example/ha_configuration.yaml)
+7. Starte Home Assistant neu.
 
 #### Methode B: Manuelle Installation
 1. Lade dieses Repository herunter.
 2. Kopiere den Ordner `custom_components/fht_climate` in dein Home Assistant-Verzeichnis `/config/custom_components/`.
-3. Starte Home Assistant neu.
+3. Erweitere die configuration.yaml im Home Assistant-Verzeichnis um Abschnitte für die vorhandenen Thermostatventile (s. example/ha_configuration.yaml)
+4. Starte Home Assistant neu.
 
 ---
 
