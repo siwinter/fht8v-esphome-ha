@@ -1,0 +1,8 @@
+{
+  "domain": "fht8_climate",
+  "name": "FHT8V Climate Controller",
+  "version": "0.1.1",
+  "dependencies": ["number", "sensor"],
+  "codeowners": [],
+  "iot_class": "calculated"
+}

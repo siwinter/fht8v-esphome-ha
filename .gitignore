@@ -1,0 +1,23 @@
+# Python / Home Assistant
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+
+# ESPHome Build-Dateien & Secrets
+.esphome/
+*.bin
+*.elf
+*.map
+secrets.yaml
+
+# Betriebssystem & Editor-Dateien
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
